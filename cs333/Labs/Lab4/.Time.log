@@ -1,0 +1,7 @@
+	hashes: 250	threads: 1	sec: 126	min: 2.10
+	hashes: 250	threads: 2	sec: 65		min: 1.08
+	hashes: 250	threads: 4	sec: 34		min: 0.57
+	hashes: 250	threads: 8	sec: 20		min: 0.33
+	hashes: 250	threads: 16	sec: 16		min: 0.27
+	hashes: 250	threads: 24	sec: 16		min: 0.27
+	hashes: 500	threads: 1	sec: 749	min: 12.48
